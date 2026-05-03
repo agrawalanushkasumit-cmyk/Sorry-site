@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>I'm Sorry</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f5e6da;
+  padding: 50px;
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+.hidden { display: none; }
+</style>
+</head>
+
+<body>
+
+<div id="page1">
+  <h1>Choose one</h1>
+  <button onclick="next()">🌸</button>
+  <button onclick="next()">🎵</button>
+</div>
+
+<div id="page2" class="hidden">
+  <h2>I’m really sorry</h2>
+  <p>
+    I know I hurt you and I regret it.<br><br>
+    You mean a lot to me.<br>
+    I want to make things right.
+  </p>
+  <button onclick="next2()">Continue</button>
+</div>
+
+<div id="page3" class="hidden">
+  <h2>Click the heart ❤️</h2>
+  <button onclick="alert('I really mean it ❤️')">❤️</button>
+</div>
+
+<script>
+function next() {
+  document.getElementById("page1").style.display = "none";
+  document.getElementById("page2").style.display = "block";
+}
+function next2() {
+  document.getElementById("page2").style.display = "none";
+  document.getElementById("page3").style.display = "block";
+}
+</script>
+
+</body>
+</html>
